@@ -2,7 +2,7 @@
 
 This is a Python implementation of a secure messaging client that utilizes advanced cryptographic primitives to ensure message confidentiality and integrity. The project was developed for educational purposes (as part of a Cryptography and Cryptanalysis laboratory exercise at FER).
 
-## Features Overview
+## Features
 
 The application implements **end-to-end encryption** using a variant of the **Double Ratchet Algorithm** (famously used in the Signal Protocol). A key feature of this specific implementation is the addition of a "Key Escrow" mechanism (a so-called "government backdoor"), which allows a third party to decrypt messages if they possess the corresponding private key, simulating regulatory requirements for communication interception.
 
@@ -32,3 +32,4 @@ The project relies on the `cryptography` library and employs the following algor
 ## Code Structure
 
 *   `messenger.py`: Main client logic, Double Ratchet protocol implementation, `Connection` and `Header` classes, and "government" decryption functions.
+*   `test-messenger.py`: A collection of unit tests. It verifies various scenarios including message exchange, government decryption, replay attack protection, and handling of out-of-order messages.
